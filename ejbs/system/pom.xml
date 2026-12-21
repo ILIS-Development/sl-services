@@ -11,8 +11,6 @@
     <version>sl_v1503a</version>
     <packaging>ejb</packaging>
     <name>EJB System</name>
-    <repositories>
-    </repositories>
     <dependencies>
         <dependency>
             <groupId>${project.groupId}</groupId>
